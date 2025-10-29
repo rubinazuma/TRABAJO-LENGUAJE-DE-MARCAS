@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rolling Stones</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo" aria-label="Logo de The Rolling Stones">🎤 The Rolling Stones</div>
+    <nav>
+      <ul class="menu" role="menubar">
+        <li><a href="#inicio">Inicio</a></li>
+        <li>
+          <a href="#" aria-haspopup="true" aria-expanded="false">Gira ▾</a>
+          <ul class="submenu" role="menu">
+            <li><a href="#gira-completa">Gira completa</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#entradas">Compra de entradas</a></li>
+          </ul>
+        </li>
+        <li><a href="#miembros">Miembros</a></li>
+        <li><a href="#discografia">Discografía</a></li>
+        <li><a href="#registro">Registro</a></li>
+      </ul> 
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="seccion">
+      <h2>📰 Últimas noticias</h2>
+      <article class="card">
+        <h3>Reedición de “Black and Blue”</h3>
+        <p>El 14 de noviembre de 2025 se lanzará una edición Super Deluxe del álbum “Black and Blue” con seis temas inéditos.</p>
+      </article>
+      <article class="card">
+        <h3>¿Nueva gira en 2026?</h3>
+        <p>Los Rolling Stones han cancelado su gira europea de 2025, pero planean volver en 2026 con más fuerza que nunca.</p>
+      </article>
+    </section>
+
+    <section id="gira-completa" class="seccion">
+      <h2>🎟️ Gira completa</h2>
+      <p>Actualmente no hay fechas confirmadas para 2025. La última gira fue en Norteamérica en 2024, con 20 conciertos y más de 880.000 entradas vendidas.</p>
+    </section>
+
+    <section id="galeria" class="seccion">
+      <h2>📸 Galería</h2>
+      <p>Explora imágenes icónicas de la banda en vivo, sesiones de estudio y momentos históricos.</p>
+    </section>
+
+    <section id="entradas" class="seccion">
+      <h2>🎫 Compra de entradas</h2>
+      <p>Las entradas estarán disponibles una vez se anuncien fechas oficiales. ¡No te lo pierdas!</p>
+    </section>
+
+    <section id="miembros" class="seccion">
+      <h2>👥 Miembros</h2>
+      <ul>
+        <li><strong>Mick Jagger</strong> – Voz</li>
+        <li><strong>Keith Richards</strong> – Guitarra</li>
+        <li><strong>Ronnie Wood</strong> – Guitarra</li>
+        <li><strong>Charlie Watts</strong> – Batería († 2021)</li>
+      </ul>
+    </section>
+
+    <section id="discografia" class="seccion">
+      <h2>💿 Discografía</h2>
+      <p>Incluye álbumes como “Let It Bleed”, “Sticky Fingers”, “Exile on Main St.”, “Hackney Diamonds” (2023) y la reedición de “Black and Blue” (2025).</p>
+    </section>
+
+    <section id="registro" class="seccion">
+      <h2>📝 Registro</h2>
+      <form>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+
+        <button type="submit">Registrarse</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 The Rolling Stones Fan Site</p>
+  </footer>
+</body>
+</html>

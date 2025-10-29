@@ -1,0 +1,137 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #111, #222);
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+
+header {
+  background-color: #000;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid crimson;
+}
+
+.logo {
+  font-family: 'Rock Salt', cursive;
+  font-size: 2em;
+  color: crimson;
+  margin-bottom: 10px;
+}
+
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: #111;
+}
+
+.menu > li {
+  margin: 0 15px;
+  position: relative;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+.menu a:hover {
+  background-color: crimson;
+}
+
+
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #222;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  min-width: 180px;
+  z-index: 1000;
+}
+
+.menu li:hover .submenu {
+  display: block;
+}
+
+.submenu li a:hover {
+  background-color: darkred;
+}
+
+
+main {
+  padding: 30px;
+}
+
+.seccion {
+  margin-bottom: 50px;
+  border-left: 5px solid crimson;
+  padding-left: 20px;
+}
+
+
+.card {
+  background-color: #333;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #000;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+
+form label {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: crimson;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: darkred;
+}
+
+
+footer {
+  background-color: #000;
+  text-align: center;
+  padding: 15px;
+  border-top: 3px solid crimson;
+  font-size: 0.9em;
+}
